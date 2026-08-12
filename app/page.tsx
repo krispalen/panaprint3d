@@ -5,7 +5,7 @@ import FB from "./FB";
 
 export default function Home() {
   return (
-    <section className="min-h-svh w-full bg-[url(/background_mobile.png)] bg-cover bg-top bg-no-repeat flex items-center justify-center md:bg-[url(/background.png)] md:bg-cover md:bg-center">
+    <section className="min-h-svh w-full bg-[url(/background_mobile.png)] bg-cover bg-center bg-no-repeat flex items-center justify-center md:bg-[url(/background.png)]">
       <div className="bg-black/30 w-full h-screen absolute inset-0" />
 
       <div className="z-7 flex flex-col items-center justify-center w-full">
