@@ -42,7 +42,7 @@ export default function Home() {
             <Whatsapp />
           </a>
           <a
-            href="https://www.instagram.com/panaprint3d/"
+            href="https://www.facebook.com/share/1HgviRNxBj/"
             className="bg-white p-3 rounded-full hover:-translate-y-1 transition-transform"
             target="_blank"
           >
