@@ -44,7 +44,7 @@ export default function Home() {
           <a
             className="bg-white p-3 rounded-full hover:-translate-y-1 transition-transform"
             target="_blank"
-            href="https://wa.me/5567992683794"
+            href="https://wa.me/5567992683794?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20PanaPrint3D%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento.%20Meu%20projeto%20%C3%A9%3A"
             aria-label="Visitar WhatsApp"
             rel="noopener noreferrer"
           >
