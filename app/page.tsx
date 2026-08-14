@@ -13,15 +13,20 @@ export default function Home() {
           <Logo />
         </div>
 
-        <p className="text-center text-white text-2xl mt-4 max-w-xl font-bold">
-          De protótipos rápidos a produtos personalizados em escala a
-          PanaPrint3D entrega impressão 3D de nível profissional para makers,
-          engenheiros e empresas de todos os tamanhos.
+        <h1 className="text-center text-white text-3xl mt-4 max-w-xl font-bold">
+          Transformamos suas ideias em realidade com impressão 3D em Dourados MS
+        </h1>
+
+        <p className="text-center text-white text-2xl max-w-xl font-bold">
+          Presentes personalizados, chaveiros, decoração, brinquedos, brindes
+          empresariais, protótipos e peças sob medida.
         </p>
 
         <a
           className="bg-white text-black py-4 px-8 rounded-xl font-bold mt-8 hover:-translate-y-1 transition-transform"
-          href="https://wa.me/5567992683794"
+          href="https://wa.me/5567992683794?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20PanaPrint3D%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento.%20Meu%20projeto%20%C3%A9%3A"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           SOLICITAR ORÇAMENTO
         </a>
@@ -31,6 +36,8 @@ export default function Home() {
             href="https://www.instagram.com/panaprint3d/"
             className="bg-white p-3 rounded-full hover:-translate-y-1 transition-transform"
             target="_blank"
+            aria-label="Visitar Instagram"
+            rel="noopener noreferrer"
           >
             <Instagram />
           </a>
@@ -38,6 +45,8 @@ export default function Home() {
             className="bg-white p-3 rounded-full hover:-translate-y-1 transition-transform"
             target="_blank"
             href="https://wa.me/5567992683794"
+            aria-label="Visitar WhatsApp"
+            rel="noopener noreferrer"
           >
             <Whatsapp />
           </a>
@@ -45,6 +54,8 @@ export default function Home() {
             href="https://www.facebook.com/share/1HgviRNxBj/"
             className="bg-white p-3 rounded-full hover:-translate-y-1 transition-transform"
             target="_blank"
+            aria-label="Visitar Facebook"
+            rel="noopener noreferrer"
           >
             <FB />
           </a>

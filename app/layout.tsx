@@ -13,9 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PanaPrint3D",
+  title:
+    "PanaPrint3D | Impressão 3D em Dourados MS | Personalizados e Projetos",
   description:
-    "Impressão 3D de nível profissional para makers, engenheiros e empresas de todos os tamanhos.",
+    "Impressão 3D em Dourados-MS. Chaveiros, presentes personalizados, brinquedos, brindes empresariais, protótipos e peças sob medida. Solicite seu orçamento.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
