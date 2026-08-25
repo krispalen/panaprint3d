@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     "PanaPrint3D | Impressão 3D em Dourados MS | Personalizados e Projetos",
   description:
     "Impressão 3D em Dourados-MS. Chaveiros, presentes personalizados, brinquedos, brindes empresariais, protótipos e peças sob medida. Solicite seu orçamento.",
+  verification: {
+    google: "OSr4UsqSEyXO42UDwh8BF-nzWHMavvGJfHo8cQkz7Fo",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
